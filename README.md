@@ -6,6 +6,7 @@ A small health check for an Oracle CDB/PDB, written for cron or a monitoring age
 - **Tablespace usage** from dba_tablespace_usage_metrics, flags any tablespace above the % limit
 - **Sessions** from v$session, separate limits for ACTIVE and INACTIVE
 - **Invalid objects** from dba_objects, flags any owner above the count limit
+- - **Long-running sessions** from v$session, flags active user calls running longer than the minute limit
 
 ## Run
     python3 ora_chk.py <PDB_NAME>
